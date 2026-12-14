@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新北里長接班提案</title>
+<meta name="claude:search" content="給政黨新北市黨部的提案頁：用 2010 到 2026 五屆村里長選舉資料，說明新北里長同額比例全國最高、2030 年交棒潮，以及工作量和報酬脫鉤的問題，並提出現任與接棒人配對的傳承計畫、候選人支援、優先里清單與政策倡議。淡紫底、斜體襯線大標、長條圖與可篩選的分區表格，像一份政策簡報。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Noto+Sans+TC:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#e3f1e4,#17221b);--card:light-dark(rgba(255,255,255,.82),rgba(34,48,39,.88));--card2:light-dark(#fff,rgba(44,60,49,.95));
+--ink:light-dark(#17251c,#e6f1e8);--ink2:light-dark(#475a4d,#b6c9bb);--ink3:light-dark(#6a7d70,#8ba090);--line:light-dark(rgba(0,0,0,.12),rgba(255,255,255,.13));
+--stay:light-dark(#2f7a4f,#7fcf9e);--chg:light-dark(#b82d60,#f28fb0);--pk2:light-dark(#f3a6c0,#a8506f);--yel:light-dark(#e6a800,#f2c94c);--soft:light-dark(#c5dcc9,#33463a);--r2:light-dark(#d9779a,#c26a8a);--r3:light-dark(#f0c0d1,#7a3f55);--on:light-dark(#fff,#10180f);
+--inf:light-dark(#7a5000,#f0c266);--infbg:light-dark(#fff1cf,#3d3120);--slot:light-dark(#3c5bb0,#9db2f0);--slotbg:light-dark(#e3e9fb,#1e2846)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Noto Sans TC",sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-weight:500;line-height:1.2;margin:0}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+#top{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:14px;padding:10px 16px;background:light-dark(rgba(227,241,228,.9),rgba(23,34,27,.9));backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+#brand{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:600;font-size:22px;text-decoration:none;white-space:nowrap}
+#nav{display:flex;gap:2px;margin-left:auto;background:var(--card);border-radius:30px;padding:4px;border:1px solid var(--line)}
+#nav a{text-decoration:none;font-size:14px;font-weight:500;color:var(--ink2);padding:8px 13px;border-radius:24px;min-height:36px;display:flex;align-items:center;white-space:nowrap}
+#nav a:hover{background:var(--card2)}
+@media(max-width:820px){#top{flex-wrap:wrap;padding:8px 12px}#nav{margin-left:0;width:100%}}
+@media(max-width:900px){#top{position:static}}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+section{padding:8px 0 40px}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:end;padding:48px 0 28px}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr);padding-top:28px}}
+.kick{font-size:14px;color:var(--ink3);margin:0 0 10px}
+.display{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:600;font-size:clamp(46px,8vw,84px);letter-spacing:-1.5px;line-height:.95;margin:0 0 14px}
+h1.t{font-size:clamp(28px,4.2vw,44px);line-height:1.15;margin:0 0 14px}
+.lead{font-size:18px;color:var(--ink2);max-width:640px;margin:0 0 10px}
+.lead b{color:var(--ink);font-weight:500}
+.hei{font-family:'Noto Sans TC',sans-serif;font-style:normal;font-weight:800;letter-spacing:.04em;line-height:1.05}
+.slot{display:inline-block;font-weight:500;color:var(--slot);background:var(--slotbg);border:1px dashed var(--slot);border-radius:4px;padding:0 6px;line-height:1.5}
+.card{background:var(--card);border:1px solid var(--line);border-radius:3px;padding:18px 18px 20px}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}
+.big{font-size:clamp(34px,5vw,46px);font-weight:700;line-height:1;letter-spacing:-1px;margin-bottom:8px}
+.big small{font-size:16px;letter-spacing:0;margin-left:2px}
+.big.hl{color:var(--chg)}
+.meta{font-size:14px;color:var(--ink2)}
+h2.sec{font-size:clamp(24px,3.4vw,32px);margin:40px 0 10px;line-height:1.25}
+h3{font-size:18px;margin:0 0 6px}
+p.p{color:var(--ink2);max-width:740px;margin:0 0 14px}
+p.p b{color:var(--ink);font-weight:500}
+.src{font-size:13px;color:var(--ink3);margin:6px 0 0}
+.inf{display:inline-block;font-size:12px;font-weight:500;color:var(--inf);background:var(--infbg);border-radius:3px;padding:0 6px;line-height:20px;margin-left:4px;vertical-align:1px;white-space:nowrap}
+.bars{display:flex;flex-direction:column;gap:7px;margin:10px 0}
+.br{display:grid;grid-template-columns:minmax(0,7.5em) minmax(0,1fr) 4.4em;gap:10px;align-items:center;font-size:14px}
+.br .t{height:24px;background:light-dark(rgba(0,0,0,.06),rgba(255,255,255,.07));border-radius:2px;overflow:hidden;display:flex}
+.br .t span{display:block;height:100%}
+.br b{font-weight:500;text-align:right;font-variant-numeric:tabular-nums}
+.br.hl b{color:var(--chg)}
+.stack span[style*="--yel"],.stack span[style*="--pk2"]{color:#2a2000}
+.cnt .br{cursor:default;border-radius:3px}.cnt .br:hover,.cnt .br:focus-visible{background:light-dark(rgba(0,0,0,.04),rgba(255,255,255,.06));outline:none}
+#tip{position:fixed;z-index:100;display:none;pointer-events:none;max-width:260px;padding:7px 11px;border-radius:6px;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.5;white-space:pre-line;font-variant-numeric:tabular-nums;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.stack{display:flex;height:30px;border-radius:2px;overflow:hidden}
+.stack span{display:flex;align-items:center;justify-content:center;color:var(--on);font-size:12px;white-space:nowrap;overflow:hidden}
+.srow{display:grid;grid-template-columns:minmax(0,6.5em) minmax(0,1fr);gap:10px;align-items:center;font-size:14px;margin:6px 0}
+.keys{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--ink2);margin-top:8px}
+.keys i{width:10px;height:10px;display:inline-block;border-radius:2px;margin-right:6px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:10px}
+.finding{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start}
+.finding .n{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:40px;line-height:.9;color:var(--stay)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:500;color:var(--ink3);font-size:13px;white-space:nowrap}
+th button{all:unset;cursor:pointer}
+th button:focus-visible{outline:2px solid var(--stay)}
+td.num{font-variant-numeric:tabular-nums;text-align:right}
+th.num{text-align:right}
+.mini{display:inline-block;height:8px;background:var(--chg);border-radius:2px;vertical-align:middle}
+.mtrack{display:inline-block;width:40px;margin-right:8px;text-align:right;vertical-align:middle;line-height:0}
+td.num{font-variant-numeric:tabular-nums}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 12px}
+.chips button{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:8px 13px;font-size:14px;cursor:pointer;min-height:40px;color:var(--ink)}
+.chips button.on{background:var(--ink);color:var(--bg);border-color:transparent}
+button:focus-visible,a:focus-visible,select:focus-visible{outline:2px solid var(--stay);outline-offset:2px}
+select{font:16px "Noto Sans TC",sans-serif;padding:8px 12px;border-radius:20px;border:1px solid var(--line);background:var(--card2);color:var(--ink);min-height:42px}
+.steps{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.step{border-top:4px solid var(--stay);background:var(--card);padding:14px 16px 16px}
+.step .w{font-size:13px;color:var(--ink3)}
+.step h3{margin:4px 0 6px}
+ul.l{margin:6px 0 0;padding-left:1.2em;color:var(--ink2)}
+ul.l li{margin:4px 0}
+.pkg{display:grid;gap:10px}
+.pkg .card h3{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.tag{font-size:12px;font-weight:500;padding:1px 8px;border-radius:10px;color:var(--on);background:var(--stay)}
+.tag.o{background:var(--chg)}
+.callout{border-left:4px solid var(--chg);padding:12px 16px;background:var(--card);margin:14px 0}
+details{background:var(--card);border:1px solid var(--line);border-radius:3px;padding:12px 16px;margin:8px 0}
+summary{cursor:pointer;font-weight:500;min-height:28px}
+footer{font-size:13px;color:var(--ink3);border-top:1px solid var(--line);padding:16px 0 48px;margin-top:30px}
+footer .fh{font-size:14px;font-weight:700;color:var(--ink2);margin:0 0 6px}
+footer .fl{margin:0;padding-left:1.2em;line-height:1.7}
+footer .fl li{margin:2px 0}
+footer .fd{margin:12px 0 0}
+@media(max-width:600px){table{font-size:13px}.stack2 thead{display:none}.stack2 tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack2 td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack2 td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--ink3)}.stack2 td:empty{display:none}.br{grid-template-columns:minmax(0,5.5em) minmax(0,1fr) 3.8em}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header id="top">
+ <a id="brand" href="#top-of-page">新北里長接班提案</a>
+ <nav id="nav" class="scroll">
+  <a href="#find">發現</a><a href="#y2030">2030</a><a href="#load">工作量</a><a href="#dist">分區</a><a href="#ask">提案</a><a href="#list">優先里</a><a href="#method">方法</a>
+ </nav>
+</header>
+
+<main class="wrap" id="top-of-page">
+<div class="hero">
+ <div>
+  <h1 class="display hei">誰來接班</h1>
+  <p class="lead">新北 2026 年有 <b>55.3%</b> 的里只有一人登記，全國最高。不是現任擋住了誰，而是這份工作的設計讓人不想接。<b>2030 年至少三分之一的現任會超過 70 歲</b>，現在開始培養接手的人還來得及。</p>
+  <p class="src">資料：中選會 2010–2026 五屆村里長選舉、內政部村里人口、政府文件與新聞。<a href="#method">方法與限制</a></p>
+ </div>
+ <div class="card" aria-label="新北只有一人登記的里比例">
+  <h3>新北只有一人登記的里</h3>
+  <div class="bars cnt" id="trend"></div>
+  <p class="src">滑過或點一下長條，看新北和全國的里數。</p>
+ </div>
+</div>
+
+<div class="grid">
+ <div class="card"><div class="big hl">55.3<small>%</small></div><div class="meta">2026 年新北市共 1,037 里，其中 573 里只有一人登記，超過半數。</div><p class="src" style="margin:6px 0 0">現任無人挑戰 531 里、前任不選只一人接 41 里、缺前屆資料 1 里。</p></div>
+ <div class="card"><div class="big">364<small>位</small></div><div class="meta">2026 年連任的里長裡，2030 年選舉時會滿 70 歲的人數，至少佔全部里的 35%。</div></div>
+ <div class="card"><div class="big">237<small>倍</small></div><div class="meta">新北人口最多的林口區南勢里有 33,894 人，最少的瑞芳區碩仁里只有 143 人，兩位里長的事務補助費卻一樣。</div></div>
+ <div class="card"><div class="big">9.2<small>%</small></div><div class="meta">新北新里長做一屆就沒再登記的比例，比全國 11.7% 低。進來的人多半留下。</div></div>
+</div>
+
+<section id="find">
+<h2 class="sec">五個發現</h2>
+<div class="two">
+ <div class="card finding"><div class="n">1</div><div>
+  <h3>缺的是進場的人，不是撐不下去的人</h3>
+  <p class="p">新北現任參選時有 <b>58.6%</b> 沒有對手（全國 44.0%）；位子空出來時，也有 <b>32.1%</b> 只有一人登記（全國 23.9%）。2022 年新上任的 219 位里長，2026 年 82.6% 連任，只有 7.3% 沒再登記。</p>
+ </div></div>
+ <div class="card finding"><div class="n">2</div><div>
+  <h3>交棒潮已經開始</h3>
+  <p class="p">新北 96 位 70 歲以上、連做四屆的里長，2026 年有 28 位沒再登記、15 位落選。各里 65 歲以上人口比例的中位數，從 2010 年的 9.2% 升到 2024 年的 20.8%。</p>
+ </div></div>
+ <div class="card finding"><div class="n">3</div><div>
+  <h3>工作量和報酬脫鉤</h3>
+  <p class="p">新北規定給里長 9 項里公務、13 項交辦事項和 5 類證明，每份清單最後都寫「其他交辦事項」。補助費全國一樣，不看人口；核銷出錯就可能變成刑案。這是制度問題，不是個人能力問題。</p>
+ </div></div>
+ <div class="card finding"><div class="n">4</div><div>
+  <h3>現有的表揚看不出誰做得好</h3>
+  <p class="p">全國特優里長和其他現任者的連任、同額比例幾乎沒差別。里長聯誼會只有 2014 年選舉公報的自述資料，成員女性只有 7%，比較像既有的人脈網絡<span class="inf">推測</span>。政府新聞稿多在表揚，很少談同額或里長的人身風險。</p>
+ </div></div>
+ <div class="card finding"><div class="n">5</div><div>
+  <h3>有準備的新人選得上</h3>
+  <p class="p">新北女性里長從 2010 年的 15.4% 升到 2022 年的 24.4%。婦全會女村里長培訓班兩屆有 27 人當選，多半先在社區當過志工。光是鼓勵沒有用，當選的人多半先在社區做過事、有人帶。</p>
+ </div></div>
+ <div class="card"><h3>里長接班計畫提案</h3>
+  <p class="p">不是來挑戰現任，而是傳承與接棒。不去挑戰做得好的現任，而是在 2030 年交棒之前，先在里裡培養接手的人，並且讓選上的人做得下去。</p>
+ </div>
+</div>
+</section>
+
+<section id="y2030">
+<h2 class="sec">2030 年：至少 364 個里會面臨交棒</h2>
+<p class="p">年紀是里長不再參選最主要的原因。2022 年的新北里長到 2026 年，70 歲以上的有 28% 沒再登記，50 多歲的只有 5.5%。</p>
+<div class="two">
+ <div class="card">
+  <h3>2022 年里長在 2026 年的去留，依 2022 年年齡</h3>
+  <div id="ageout"></div>
+  <div class="keys"><span><i style="background:var(--stay)"></i>連任</span><span><i style="background:var(--chg)"></i>沒再登記</span><span><i style="background:var(--yel)"></i>落選</span><span><i style="background:var(--soft)"></i>其他</span></div>
+  <p class="src">新北 1,032 位 2022 年里長。2026 年資料沒有生日，同里同名就算同一人<span class="inf">推測</span>。</p>
+ </div>
+ <div class="card">
+  <h3>新北 1,037 個里的現任，2030 年選舉時幾歲</h3>
+  <div class="stack" id="age2030"></div>
+  <div class="keys"><span><i style="background:var(--chg)"></i>75 歲以上 163</span><span><i style="background:var(--pk2)"></i>70–74 歲 201</span><span><i style="background:var(--stay)"></i>未滿 70 歲 445</span><span><i style="background:var(--soft)"></i>2026 新上任，年齡未知 228</span></div>
+  <p class="p" style="margin-top:12px">這 364 位裡有 31 位 2030 年會超過 80 歲。2026 年新上任的 228 位沒有年齡資料，所以 364 是最少的數字。</p>
+  <p class="src">年齡用 2022 年中選會資料的出生年推算到 2030 年。</p>
+ </div>
+</div>
+<div class="callout">2026 年新北有 116 位里長沒再登記，其中 39 個里只有一個人出來接，等於沒有選擇。2030 年空出來的位子會更多，如果沒有人先在這些里做好準備，同額比例會再往上升。</div>
+</section>
+
+<section id="load">
+<h2 class="sec">工作量：同樣的補助費，從 143 人到 3 萬多人</h2>
+<div class="two">
+ <div class="card">
+  <h3>新北各里人口（2024 年底）</h3>
+  <div class="bars" id="popbins"></div>
+  <p class="src">中位數 3,588 人。超過 1 萬人的里有 35 個，不到 1,000 人的有 125 個。</p>
+ </div>
+ <div class="card">
+  <h3>每位里民分到的里務經費，一年</h3>
+  <div class="bars" id="perhead"></div>
+  <p class="p">事務補助費（2027 年起每月 56,160 元）加上新北里基層建設經費（2027 年起每里 70 萬元起，每 2,000 人加 6 萬元），除以里人口<span class="inf">推算</span>。大里的里長每位里民只分到幾十元，工作量卻跟人口一起變大。</p>
+ </div>
+</div>
+<div class="two" style="margin-top:10px">
+ <div class="card">
+  <h3>規定裡的工作</h3>
+  <ul class="l">
+   <li>新北「里長角色、職務與工作事項」：9 項里公務、13 項交辦、5 類證明。</li>
+   <li>交辦包含公告欄、資源回收、登革熱、守望相助、精神病與傳染病通報、受虐兒童與獨老訪視、急難救助、災害通報與撤離。</li>
+   <li>新莊區里長服務手冊再補 11 項實務：管財產、核銷經費、管守望相助隊、發防汛砂包等。對口單位有區公所 5 個課室、市府 13 個局處。</li>
+   <li>近年疊上來的任務：防災士證照、城鎮韌性演習、反詐宣導、疫苗動員。沒有看到哪一項被拿掉。</li>
+  </ul>
+ </div>
+ <div class="card">
+  <h3>里長自己說最難的三件事</h3>
+  <ul class="l">
+   <li><b>陳情沒有邊界：</b>汐止湖興里長說約九成時間在處理陳情，推動政見不到一成。</li>
+   <li><b>災害時失控：</b>颱風停電、疫苗預約時，一天上百通電話，包括辱罵。</li>
+   <li><b>核銷風險：</b>空白收據、浮報租金、人頭請領都有判決，新北昌平里有判決、蘆洲有起訴。被告常說錢用在里務，代表收據制度和基層做法有落差。</li>
+  </ul>
+  <p class="src">來源：公視、報導者、關鍵評論網、法院判決，整理在里長工作困難研究。</p>
+ </div>
+</div>
+</section>
+
+<section id="dist">
+<h2 class="sec">29 區比較</h2>
+<p class="p">2026 年只有一人登記的比例最高的是林口 71.4%、淡水 70.5%、八里和萬里各 70.0%、三芝 69.2%。到 2030 年下一次里長選舉時，板橋有 25 位、三重有 18 位現任里長會滿 75 歲，是人數最多的兩區。點欄位名稱可以排序。</p>
+<div class="scroll"><table class="stack2" id="dtab"></table></div>
+<p class="src">新人一屆就走：2010、2014、2018 年第一次當選的新里長，下一屆沒有在任何里或公職登記的人數／新里長人數（姓名加生日比對）。</p>
+</section>
+
+<section id="ask">
+<h2 class="sec">提案：四組可以馬上開始的工作</h2>
+<p class="p">建議的時程以 2030 年 11 月村里長選舉為終點。2026 年的登記期是 8 月底到 9 月初，2030 年以中選會公告為準。</p>
+
+<h3 style="margin-top:20px">一、2030 年前的傳承與接棒</h3>
+<p class="p">接棒人跟著現任學，同時用年輕人的工具幫現任處理陳情、核銷和交辦，讓現任的工作從現在開始減輕。</p>
+<div class="steps" id="timeline"></div>
+
+<h3 style="margin-top:26px">二、現任與未來里長的支援系統（黨部可以做的）</h3>
+<p class="p">對象是現任里長和接棒人。現任現在就能用，接棒人跟著現任一起用，選上後繼續用。</p>
+<div class="pkg two">
+ <div class="card"><h3>數位化：資料、通訊、服務 <span class="tag o">優先</span></h3><ul class="l"><li>資料：陳情案件、活動紀錄、收據與照片統一數位歸檔，交棒時完整交給下一任；涉及里民個資的部分依個資法處理。</li><li>通訊：LINE 官方帳號或群組範本，公告、陳情收件、緊急通知分開，不用每件事都靠私人手機。</li><li>服務：陳情進度追蹤表、交辦事項行事曆、常見申請（急難救助、各類證明）的流程說明。</li><li>黨部提供工具、範本和教學；接棒人負責導入和日常維護。</li></ul></div>
+ <div class="card"><h3>核銷與會計</h3><ul class="l"><li>每區一位會計志工或專業人員，現任可隨時諮詢，新任第一年每季陪同檢查一次經費。</li><li>提供收據、活動簽到、照片紀錄的範本，從第一場活動就照做。</li><li>不收空白收據、不灌水、不找人頭。</li></ul></div>
+ <div class="card"><h3>法律協助</h3><ul class="l"><li>律師諮詢窗口：核銷疑義、誹謗與侮辱官司、陳情糾紛。</li><li>涉訟時的基本費用支援。</li></ul></div>
+ <div class="card"><h3>人身安全</h3><ul class="l"><li>處理檢舉、噪音、鄰里糾紛的標準作法：不單獨赴約、留紀錄、找警方或調解委員會一起。</li><li>女性里長的安全網：緊急聯絡人與同儕陪同。</li></ul></div>
+ <div class="card"><h3>里長網絡</h3><ul class="l"><li>現任、卸任里長和接棒人在同一個網絡，每月共學，交換各里的作法。</li><li>卸任里長擔任顧問，新任第一年有人可以問。</li></ul></div>
+ <div class="card"><h3>參選實務</h3><ul class="l"><li>登記文件、政見公報、競選經費上限試算、政治獻金專戶，由黨部協助處理。</li><li>2026 年保證金 3 萬元，可考慮由黨部負擔或協助。</li></ul></div>
+</div>
+
+<h3 style="margin-top:26px">三、優先里：先準備接手的人，不是去挑戰現任</h3>
+<p class="p">用三個訊號找出 2030 年最可能需要新人的里：現任 2030 年的年齡、2026 年是不是空缺只有一人登記、是不是長期只有一人登記。得 3 分以上的有 <b>336 個里</b>，其中 131 個得 4 分以上。完整清單在 <a href="#list">優先里</a>。</p>
+<div class="grid">
+ <div class="card"><div class="big">20<small>里</small></div><div class="meta">現任 2030 年 75 歲以上，而且五屆都只有一人登記（5 分）。</div></div>
+ <div class="card"><div class="big">131<small>里</small></div><div class="meta">得 4 分以上，例如現任 75 歲以上又同額，或空缺只一人接。</div></div>
+ <div class="card"><div class="big">41<small>里</small></div><div class="meta">2026 年前任不選、只有一個人登記接手的里。</div></div>
+</div>
+<p class="p" style="margin-top:12px">作法建議：先拜訪這些里的現任里長，談傳承與接棒，請他們推薦里內的志工或幹部當接棒人。做得好的現任就是帶接棒人的師傅。</p>
+
+<h3 style="margin-top:26px">四、政策倡議：讓這份工作做得下去</h3>
+<div class="pkg two">
+ <div class="card"><h3>補助依人口加權</h3><p class="p">事務補助費是中央法定的全國標準，需要立委修法；新北市可先調整里基層建設經費的分級，讓大里、高齡里多一些人力與經費。</p></div>
+ <div class="card"><h3>清楚的核銷規則</h3><p class="p">全市統一的核銷手冊與範本、里辦公處空間或租金的明確規定，減少「錢用在里務，但收據不合規」變成刑案的情況。</p></div>
+ <div class="card"><h3>交辦事項清楚且有支援系統</h3><p class="p">把交辦事項列成清單，每項寫清楚要做什麼、哪個局處負責、有什麼工具或窗口可以用；市府新增交辦時同時配人力或經費，而不是只寫「其他交辦事項」。</p></div>
+ <div class="card"><h3>里幹事與行政支援</h3><p class="p">新北里長曾說簡化行政比加錢實際。里幹事一人顧多個里時，行政就落到里長身上。</p></div>
+</div>
+
+</section>
+
+<section id="list">
+<h2 class="sec">優先里清單</h2>
+<p class="p">接棒分數越高，這個里 2030 年越需要有人接棒，最高 5 分。分數不代表現任做得好不好。</p>
+<ul class="l">
+ <li>現任 2030 年 75 歲以上 +3，70–74 歲 +2</li>
+ <li>2026 年前任不選、只有一人接 +2</li>
+ <li>五屆都只有一人登記 +2，只有 2026 年只有一人登記 +1</li>
+</ul>
+<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+ <label for="dsel" class="meta">區</label><select id="dsel"></select>
+ <div class="chips" id="minsc" style="margin:0"></div>
+</div>
+<p class="meta" id="lcount"></p>
+<div class="scroll"><table class="stack2" id="ptab"></table></div>
+<p class="src">現任年齡只列區間，不列姓名。年齡、連任屆數都靠姓名比對<span class="inf">推測</span>。</p>
+</section>
+
+<section id="method">
+<h2 class="sec">方法與限制</h2>
+<details open><summary>同一個人怎麼判斷</summary>
+<ul class="l">
+ <li>2010–2022：同一里、同姓名，加上出生日期；異體字與罕用字（例如啟／啓、私用碼）已統一。</li>
+ <li>2026：沒有生日，只用同里同姓名，所以「連任」「同一人」都是推測。</li>
+ <li>家族接班、改名都沒有算進主要數字。</li>
+</ul></details>
+<details><summary>標「推測」與「推算」的地方</summary>
+<ul class="l">
+ <li>每人經費：事務補助費加上里基層建設經費，除以 2024 年里人口；上限假設 118 萬元，沒有包含議員建議款等其他經費。</li>
+ <li>「沒再登記」包括過世、生病、搬家，資料分不出原因。</li>
+ <li>表揚與聯誼會的比較來自全國資料（內政部 108、112 年特優名單，2014 年選舉公報自述），不是新北單獨的分析。</li>
+</ul></details>
+<details><summary>這份提案沒有做的事</summary>
+<ul class="l">
+ <li>沒有問過任何現任或卸任里長，「為什麼一屆就走」需要訪談補上。</li>
+ <li>沒有里長工時、自付金額的調查資料。</li>
+ <li>沒有評估任何政黨在新北各區的組織能量。</li>
+</ul></details>
+<footer>
+<h3 class="fh">資料來源</h3>
+<ul class="fl">
+ <li>選舉：中選會村里長選舉資料 2010、2014、2018、2022 年（候選人、得票、當選、性別、出生日期），經 GitHub kiang/db.cec.gov.tw 鏡像取得。</li>
+ <li>2026 年選舉：中選會投開票所計票表，經 GitHub kiang/vote2026 鏡像取得（2026 年 11 月 29 日版本）。計票表沒有當選標記，以最高票者當作當選人。</li>
+ <li>以上選舉資料都沒有和中選會官網逐檔比對。</li>
+ <li>2010 年人口：內政部 SEGIS 村里統計，經 GitHub joufeihuang/ritw108 整理版取得。</li>
+ <li>2024 年人口：內政部戶政司村里年齡人口，經 GitHub efendilin/twmap 整理版取得。</li>
+ <li>22 項工作：新北市「里長角色、職務與工作事項」（9 項里公務、13 項交辦），另參考新莊區第 4 屆里長服務手冊。</li>
+ <li>事務補助費每月 56,160 元：中央社 2026 年 11 月 26 日報導。</li>
+ <li>新北里基層建設經費每里 70 萬元起、每 2,000 人加 6 萬元：聯合報 2026 年 7 月 22 日報導。</li>
+ <li>里長工作困難：公視、報導者、關鍵評論網的報導與法院判決。</li>
+ <li>政府交辦事項與表揚：各縣市政府與中央的新聞稿、新聞報導，整理到 2026 年 12 月 13 日。</li>
+ <li>婦全會女村里長人才培訓班 2018、2022 兩屆當選人數：婦全會網站。</li>
+ <li>特優里長：內政部 108 年特優村里長名冊（國網中心 SciDM 鏡像，原為政府資料開放平臺資料集）、內政部 112 年表揚專輯。</li>
+ <li>里長聯誼會：2014 年選舉公報候選人自述，經 GitHub kiang/bulletin-cake 取得。</li>
+ <li>2030 年年齡：用 2022 年中選會資料的出生年推算，只算 2026 年同里同名連任的里長。</li>
+</ul>
+<p class="fd">資料整理到 2026 年 12 月 14 日</p>
+</footer>
+</section>
+</main>
+
+<script id="data" type="application/json">{"trend":[["2010",38.3,395,1032,2272,7831,29.0],["2014",48.8,503,1031,2994,7848,38.1],["2018",41.9,432,1030,2561,7754,33.0],["2022",50.4,520,1032,3063,7748,39.5],["2026",55.3,573,1037,3188,7776,41.0]],"ageout":[{"band":"未滿 40","stay":34,"quit":3,"lost":3,"other":5},{"band":"40–49 歲","stay":96,"quit":5,"lost":8,"other":0},{"band":"50–59 歲","stay":261,"quit":16,"lost":14,"other":2},{"band":"60–69 歲","stay":357,"quit":55,"lost":40,"other":1},{"band":"70 歲以上","stay":73,"quit":37,"lost":20,"other":2}],"age2030":[["75+",163,"var(--chg)"],["70-74",201,"var(--pk2)"],["<70",445,"var(--stay)"],["未知",228,"var(--soft)"]],"popbins":[["不到 1,000",125],["1,000–2,000",135],["2,000–4,000",339],["4,000–7,000",321],["7,000–1 萬",72],["1 萬以上",35]],"perhead":[["最小的里（143 人）",9608],["不到 1,000 人的里",2377],["中位數的里",400],["超過 1 萬人的里",141],["最大的里（33,894 人）",55]],"timeline":[{"w":"現在就開始","h":"盤點與拜訪","items":["拜訪優先里的現任里長，談傳承與接棒，請現任推薦里內願意跟著學的人。","從已經在里裡做事的人找起：社區發展協會幹部、守望相助隊、志工、鄰長、學校家長會。","成立黨部的里長工作小組，負責配對現任與接棒人，負責人由黨部指定。"]},{"w":"2027 年開始","h":"跟著現任學","items":["每位接棒人跟著現任里長，像二代或副手一樣跑里務：陳情、會勘、里民大會、經費核銷。","現任教實務；黨部補課：核銷實作、防災與社福通報、自身安全。","同一區的接棒人定期聚會，交流各里的作法。"]},{"w":"同一時間開始","h":"幫現任數位化，現在就減輕工作","items":["陳情：用 LINE 官方帳號或群組收件、公告，接棒人整理成進度表，現任不必每通電話自己記。","核銷：收據、活動簽到、照片數位歸檔，按範本整理，降低收據出錯變成刑案的風險。","交辦：新北 22 項交辦事項做成清單和行事曆，接棒人負責提醒與彙整。"]},{"w":"2029 年","h":"交棒準備","items":["接棒人自己在里裡辦活動，讓里民認識。","現任、接棒人和家人一起決定 2030 年由誰登記。","現任決定續任時，接棒人繼續當副手，不推人去和現任對選。"]},{"w":"2030 年上半年前","h":"決定與準備","items":["確認推薦名單，避免同一里推兩位。","任期屆滿前 4 個月起可開政治獻金專戶。","準備登記文件、政見公報、競選經費試算。"]},{"w":"2030 年下半年起","h":"登記、投票與選後","items":["登記期約在 9 月初，以中選會公告為準。","當選後第一年：卸任里長當顧問、核銷教練每季陪同、新任里長同儕群組。","沒有登記或落選的接棒人留在網絡裡，四年後還能再出發。"]}],"districts":[{"district":"板橋","villages_2026":126,"single_2026":63,"single_pct_2026":50,"incumbent_unopposed":59,"open_seat_single":4,"pop_2024":553538,"pop_per_village_median":3902.5,"pop_per_village_max":14434,"pop_per_village_min":927,"newcomers_2010_2018":61,"newcomer_quit":4,"newcomer_quit_pct":6.6,"newcomers_2022":33,"newcomers_2022_quit":2,"same_person_5terms":44,"same_person_5terms_pct":35.2,"incumbent_70plus_in_2030":54,"incumbent_75plus_in_2030":25},{"district":"三重","villages_2026":118,"single_2026":71,"single_pct_2026":60.2,"incumbent_unopposed":69,"open_seat_single":2,"pop_2024":383355,"pop_per_village_median":2593,"pop_per_village_max":9750,"pop_per_village_min":803,"newcomers_2010_2018":57,"newcomer_quit":5,"newcomer_quit_pct":8.8,"newcomers_2022":31,"newcomers_2022_quit":2,"same_person_5terms":39,"same_person_5terms_pct":33.1,"incumbent_70plus_in_2030":41,"incumbent_75plus_in_2030":18},{"district":"中和","villages_2026":93,"single_2026":48,"single_pct_2026":51.6,"incumbent_unopposed":46,"open_seat_single":2,"pop_2024":399735,"pop_per_village_median":4130,"pop_per_village_max":10124,"pop_per_village_min":313,"newcomers_2010_2018":34,"newcomer_quit":1,"newcomer_quit_pct":2.9,"newcomers_2022":20,"newcomers_2022_quit":1,"same_person_5terms":41,"same_person_5terms_pct":44.1,"incumbent_70plus_in_2030":31,"incumbent_75plus_in_2030":13},{"district":"新莊","villages_2026":84,"single_2026":40,"single_pct_2026":47.6,"incumbent_unopposed":37,"open_seat_single":3,"pop_2024":423503,"pop_per_village_median":4414.5,"pop_per_village_max":16192,"pop_per_village_min":1320,"newcomers_2010_2018":37,"newcomer_quit":1,"newcomer_quit_pct":2.7,"newcomers_2022":16,"newcomers_2022_quit":1,"same_person_5terms":37,"same_person_5terms_pct":44,"incumbent_70plus_in_2030":34,"incumbent_75plus_in_2030":13},{"district":"新店","villages_2026":69,"single_2026":46,"single_pct_2026":66.7,"incumbent_unopposed":44,"open_seat_single":2,"pop_2024":306571,"pop_per_village_median":3779,"pop_per_village_max":14122,"pop_per_village_min":753,"newcomers_2010_2018":23,"newcomer_quit":4,"newcomer_quit_pct":17.4,"newcomers_2022":17,"newcomers_2022_quit":0,"same_person_5terms":27,"same_person_5terms_pct":39.1,"incumbent_70plus_in_2030":21,"incumbent_75plus_in_2030":8},{"district":"永和","villages_2026":61,"single_2026":36,"single_pct_2026":59,"incumbent_unopposed":31,"open_seat_single":5,"pop_2024":211602,"pop_per_village_median":3339,"pop_per_village_max":11015,"pop_per_village_min":727,"newcomers_2010_2018":31,"newcomer_quit":6,"newcomer_quit_pct":19.4,"newcomers_2022":15,"newcomers_2022_quit":0,"same_person_5terms":17,"same_person_5terms_pct":28.3,"incumbent_70plus_in_2030":13,"incumbent_75plus_in_2030":10},{"district":"汐止","villages_2026":50,"single_2026":25,"single_pct_2026":50,"incumbent_unopposed":24,"open_seat_single":1,"pop_2024":210817,"pop_per_village_median":4800,"pop_per_village_max":8545,"pop_per_village_min":318,"newcomers_2010_2018":24,"newcomer_quit":3,"newcomer_quit_pct":12.5,"newcomers_2022":11,"newcomers_2022_quit":1,"same_person_5terms":19,"same_person_5terms_pct":38,"incumbent_70plus_in_2030":19,"incumbent_75plus_in_2030":6},{"district":"土城","villages_2026":47,"single_2026":30,"single_pct_2026":63.8,"incumbent_unopposed":29,"open_seat_single":1,"pop_2024":241224,"pop_per_village_median":5143,"pop_per_village_max":9561,"pop_per_village_min":1595,"newcomers_2010_2018":20,"newcomer_quit":4,"newcomer_quit_pct":20,"newcomers_2022":6,"newcomers_2022_quit":1,"same_person_5terms":22,"same_person_5terms_pct":46.8,"incumbent_70plus_in_2030":20,"incumbent_75plus_in_2030":10},{"district":"淡水","villages_2026":44,"single_2026":31,"single_pct_2026":70.5,"incumbent_unopposed":29,"open_seat_single":2,"pop_2024":200726,"pop_per_village_median":3536,"pop_per_village_max":30427,"pop_per_village_min":412,"newcomers_2010_2018":14,"newcomer_quit":0,"newcomer_quit_pct":0,"newcomers_2022":5,"newcomers_2022_quit":1,"same_person_5terms":20,"same_person_5terms_pct":47.6,"incumbent_70plus_in_2030":15,"incumbent_75plus_in_2030":5},{"district":"樹林","villages_2026":42,"single_2026":17,"single_pct_2026":40.5,"incumbent_unopposed":15,"open_seat_single":2,"pop_2024":173959,"pop_per_village_median":3840,"pop_per_village_max":16750,"pop_per_village_min":895,"newcomers_2010_2018":24,"newcomer_quit":4,"newcomer_quit_pct":16.7,"newcomers_2022":9,"newcomers_2022_quit":0,"same_person_5terms":14,"same_person_5terms_pct":33.3,"incumbent_70plus_in_2030":16,"incumbent_75plus_in_2030":8},{"district":"蘆洲","villages_2026":38,"single_2026":16,"single_pct_2026":42.1,"incumbent_unopposed":14,"open_seat_single":2,"pop_2024":198359,"pop_per_village_median":5019,"pop_per_village_max":15848,"pop_per_village_min":2164,"newcomers_2010_2018":16,"newcomer_quit":0,"newcomer_quit_pct":0,"newcomers_2022":6,"newcomers_2022_quit":0,"same_person_5terms":15,"same_person_5terms_pct":39.5,"incumbent_70plus_in_2030":14,"incumbent_75plus_in_2030":7},{"district":"瑞芳","villages_2026":34,"single_2026":22,"single_pct_2026":64.7,"incumbent_unopposed":19,"open_seat_single":3,"pop_2024":36330,"pop_per_village_median":669,"pop_per_village_max":3849,"pop_per_village_min":143,"newcomers_2010_2018":21,"newcomer_quit":2,"newcomer_quit_pct":9.5,"newcomers_2022":3,"newcomers_2022_quit":1,"same_person_5terms":8,"same_person_5terms_pct":23.5,"incumbent_70plus_in_2030":7,"incumbent_75plus_in_2030":3},{"district":"三峽","villages_2026":28,"single_2026":16,"single_pct_2026":57.1,"incumbent_unopposed":14,"open_seat_single":2,"pop_2024":115335,"pop_per_village_median":2644.5,"pop_per_village_max":17215,"pop_per_village_min":301,"newcomers_2010_2018":17,"newcomer_quit":0,"newcomer_quit_pct":0,"newcomers_2022":2,"newcomers_2022_quit":0,"same_person_5terms":8,"same_person_5terms_pct":28.6,"incumbent_70plus_in_2030":6,"incumbent_75plus_in_2030":1},{"district":"林口","villages_2026":21,"single_2026":15,"single_pct_2026":71.4,"incumbent_unopposed":13,"open_seat_single":1,"pop_2024":136075,"pop_per_village_median":4355,"pop_per_village_max":33894,"pop_per_village_min":857,"newcomers_2010_2018":5,"newcomer_quit":0,"newcomer_quit_pct":0,"newcomers_2022":1,"newcomers_2022_quit":0,"same_person_5terms":9,"same_person_5terms_pct":52.9,"incumbent_70plus_in_2030":8,"incumbent_75plus_in_2030":1},{"district":"五股","villages_2026":21,"single_2026":7,"single_pct_2026":33.3,"incumbent_unopposed":5,"open_seat_single":2,"pop_2024":93860,"pop_per_village_median":3851,"pop_per_village_max":14508,"pop_per_village_min":1142,"newcomers_2010_2018":9,"newcomer_quit":0,"newcomer_quit_pct":0,"newcomers_2022":7,"newcomers_2022_quit":1,"same_person_5terms":2,"same_person_5terms_pct":10,"incumbent_70plus_in_2030":3,"incumbent_75plus_in_2030":0},{"district":"鶯歌","villages_2026":20,"single_2026":9,"single_pct_2026":45,"incumbent_unopposed":9,"open_seat_single":0,"pop_2024":89339,"pop_per_village_median":4773.5,"pop_per_village_max":10193,"pop_per_village_min":270,"newcomers_2010_2018":11,"newcomer_quit":0,"newcomer_quit_pct":0,"newcomers_2022":2,"newcomers_2022_quit":0,"same_person_5terms":6,"same_person_5terms_pct":30,"incumbent_70plus_in_2030":8,"incumbent_75plus_in_2030":6},{"district":"泰山","villages_2026":17,"single_2026":10,"single_pct_2026":58.8,"incumbent_unopposed":10,"open_seat_single":0,"pop_2024":77667,"pop_per_village_median":3922,"pop_per_village_max":10103,"pop_per_village_min":876,"newcomers_2010_2018":5,"newcomer_quit":0,"newcomer_quit_pct":0,"newcomers_2022":7,"newcomers_2022_quit":1,"same_person_5terms":8,"same_person_5terms_pct":47.1,"incumbent_70plus_in_2030":8,"incumbent_75plus_in_2030":5},{"district":"金山","villages_2026":15,"single_2026":8,"single_pct_2026":53.3,"incumbent_unopposed":8,"open_seat_single":0,"pop_2024":20059,"pop_per_village_median":676,"pop_per_village_max":5461,"pop_per_village_min":168,"newcomers_2010_2018":5,"newcomer_quit":0,"newcomer_quit_pct":0,"newcomers_2022":2,"newcomers_2022_quit":1,"same_person_5terms":6,"same_person_5terms_pct":40,"incumbent_70plus_in_2030":5,"incumbent_75plus_in_2030":4},{"district":"三芝","villages_2026":13,"single_2026":9,"single_pct_2026":69.2,"incumbent_unopposed":7,"open_seat_single":2,"pop_2024":22080,"pop_per_village_median":815,"pop_per_village_max":7110,"pop_per_village_min":317,"newcomers_2010_2018":2,"newcomer_quit":0,"newcomer_quit_pct":0,"newcomers_2022":1,"newcomers_2022_quit":0,"same_person_5terms":7,"same_person_5terms_pct":53.8,"incumbent_70plus_in_2030":7,"incumbent_75plus_in_2030":4},{"district":"石碇","villages_2026":12,"single_2026":8,"single_pct_2026":66.7,"incumbent_unopposed":7,"open_seat_single":1,"pop_2024":7068,"pop_per_village_median":595,"pop_per_village_max":1050,"pop_per_village_min":264,"newcomers_2010_2018":8,"newcomer_quit":1,"newcomer_quit_pct":12.5,"newcomers_2022":3,"newcomers_2022_quit":2,"same_person_5terms":4,"same_person_5terms_pct":33.3,"incumbent_70plus_in_2030":8,"incumbent_75plus_in_2030":4},{"district":"平溪","villages_2026":12,"single_2026":8,"single_pct_2026":66.7,"incumbent_unopposed":8,"open_seat_single":0,"pop_2024":4049,"pop_per_village_median":281,"pop_per_village_max":818,"pop_per_village_min":147,"newcomers_2010_2018":7,"newcomer_quit":1,"newcomer_quit_pct":14.3,"newcomers_2022":3,"newcomers_2022_quit":0,"same_person_5terms":5,"same_person_5terms_pct":41.7,"incumbent_70plus_in_2030":4,"incumbent_75plus_in_2030":2},{"district":"雙溪","villages_2026":12,"single_2026":6,"single_pct_2026":50,"incumbent_unopposed":6,"open_seat_single":0,"pop_2024":7686,"pop_per_village_median":519,"pop_per_village_max":1454,"pop_per_village_min":323,"newcomers_2010_2018":4,"newcomer_quit":1,"newcomer_quit_pct":25,"newcomers_2022":4,"newcomers_2022_quit":0,"same_person_5terms":4,"same_person_5terms_pct":36.4,"incumbent_70plus_in_2030":5,"incumbent_75plus_in_2030":2},{"district":"貢寮","villages_2026":11,"single_2026":6,"single_pct_2026":54.5,"incumbent_unopposed":6,"open_seat_single":0,"pop_2024":10719,"pop_per_village_median":778,"pop_per_village_max":1997,"pop_per_village_min":380,"newcomers_2010_2018":5,"newcomer_quit":1,"newcomer_quit_pct":20,"newcomers_2022":1,"newcomers_2022_quit":0,"same_person_5terms":4,"same_person_5terms_pct":40,"incumbent_70plus_in_2030":4,"incumbent_75plus_in_2030":1},{"district":"八里","villages_2026":10,"single_2026":7,"single_pct_2026":70,"incumbent_unopposed":6,"open_seat_single":1,"pop_2024":42674,"pop_per_village_median":3968,"pop_per_village_max":7720,"pop_per_village_min":1710,"newcomers_2010_2018":6,"newcomer_quit":1,"newcomer_quit_pct":16.7,"newcomers_2022":2,"newcomers_2022_quit":0,"same_person_5terms":4,"same_person_5terms_pct":40,"incumbent_70plus_in_2030":2,"incumbent_75plus_in_2030":1},{"district":"萬里","villages_2026":10,"single_2026":7,"single_pct_2026":70,"incumbent_unopposed":6,"open_seat_single":1,"pop_2024":20622,"pop_per_village_median":2023,"pop_per_village_max":4643,"pop_per_village_min":389,"newcomers_2010_2018":5,"newcomer_quit":1,"newcomer_quit_pct":20,"newcomers_2022":2,"newcomers_2022_quit":0,"same_person_5terms":4,"same_person_5terms_pct":40,"incumbent_70plus_in_2030":3,"incumbent_75plus_in_2030":2},{"district":"石門","villages_2026":9,"single_2026":5,"single_pct_2026":55.6,"incumbent_unopposed":4,"open_seat_single":1,"pop_2024":10397,"pop_per_village_median":1182,"pop_per_village_max":2097,"pop_per_village_min":260,"newcomers_2010_2018":4,"newcomer_quit":0,"newcomer_quit_pct":0,"newcomers_2022":4,"newcomers_2022_quit":0,"same_person_5terms":1,"same_person_5terms_pct":11.1,"incumbent_70plus_in_2030":3,"incumbent_75plus_in_2030":2},{"district":"深坑","villages_2026":8,"single_2026":2,"single_pct_2026":25,"incumbent_unopposed":2,"open_seat_single":0,"pop_2024":23636,"pop_per_village_median":2619.5,"pop_per_village_max":6512,"pop_per_village_min":578,"newcomers_2010_2018":1,"newcomer_quit":0,"newcomer_quit_pct":0,"newcomers_2022":1,"newcomers_2022_quit":0,"same_person_5terms":4,"same_person_5terms_pct":50,"incumbent_70plus_in_2030":2,"incumbent_75plus_in_2030":1},{"district":"坪林","villages_2026":7,"single_2026":4,"single_pct_2026":57.1,"incumbent_unopposed":3,"open_seat_single":1,"pop_2024":5902,"pop_per_village_median":877.5,"pop_per_village_max":1413,"pop_per_village_min":706,"newcomers_2010_2018":7,"newcomer_quit":2,"newcomer_quit_pct":28.6,"newcomers_2022":4,"newcomers_2022_quit":1,"same_person_5terms":0,"same_person_5terms_pct":0,"incumbent_70plus_in_2030":1,"incumbent_75plus_in_2030":0},{"district":"烏來","villages_2026":5,"single_2026":1,"single_pct_2026":20,"incumbent_unopposed":1,"open_seat_single":0,"pop_2024":6309,"pop_per_village_median":797,"pop_per_village_max":2803,"pop_per_village_min":244,"newcomers_2010_2018":6,"newcomer_quit":1,"newcomer_quit_pct":16.7,"newcomers_2022":1,"newcomers_2022_quit":0,"same_person_5terms":0,"same_person_5terms_pct":0,"incumbent_70plus_in_2030":2,"incumbent_75plus_in_2030":1}],"priority":[{"d":"三重","v":"慈惠","s":5,"r":"現任2030年約75歲以上；五屆都只有一人登記","a":82,"t":5,"p":2257},{"d":"三重","v":"正德","s":5,"r":"現任2030年約75歲以上；五屆都只有一人登記","a":78,"t":5,"p":1120},{"d":"三重","v":"菜寮","s":5,"r":"現任2030年約75歲以上；五屆都只有一人登記","a":82,"t":5,"p":2247},{"d":"三重","v":"長福","s":5,"r":"現任2030年約75歲以上；五屆都只有一人登記","a":78,"t":5,"p":1557},{"d":"中和","v":"景福","s":5,"r":"現任2030年約75歲以上；五屆都只有一人登記","a":77,"t":5,"p":6320},{"d":"八里","v":"下罟","s":5,"r":"現任2030年約75歲以上；五屆都只有一人登記","a":75,"t":5,"p":1765},{"d":"板橋","v":"光仁","s":5,"r":"現任2030年約75歲以上；五屆都只有一人登記","a":77,"t":5,"p":2888},{"d":"板橋","v":"文德","s":5,"r":"現任2030年約75歲以上；五屆都只有一人登記","a":76,"t":5,"p":3358},{"d":"板橋","v":"歡園","s":5,"r":"現任2030年約75歲以上；五屆都只有一人登記","a":79,"t":5,"p":1114},{"d":"板橋","v":"溪北","s":5,"r":"現任2030年約75歲以上；五屆都只有一人登記","a":77,"t":5,"p":3568},{"d":"板橋","v":"留侯","s":5,"r":"現任2030年約75歲以上；五屆都只有一人登記","a":76,"t":5,"p":1663},{"d":"板橋","v":"華貴","s":5,"r":"現任2030年約75歲以上；五屆都只有一人登記","a":77,"t":5,"p":2506},{"d":"板橋","v":"黃石","s":5,"r":"現任2030年約75歲以上；五屆都只有一人登記","a":77,"t":5,"p":1325},{"d":"樹林","v":"圳安","s":5,"r":"現任2030年約75歲以上；五屆都只有一人登記","a":75,"t":5,"p":3634},{"d":"樹林","v":"圳民","s":5,"r":"現任2030年約75歲以上；五屆都只有一人登記","a":77,"t":5,"p":2839},{"d":"樹林","v":"樹北","s":5,"r":"現任2030年約75歲以上；五屆都只有一人登記","a":83,"t":5,"p":895},{"d":"永和","v":"水源","s":5,"r":"現任2030年約75歲以上；五屆都只有一人登記","a":76,"t":5,"p":3866},{"d":"汐止","v":"北峰","s":5,"r":"現任2030年約75歲以上；五屆都只有一人登記","a":79,"t":5,"p":5240},{"d":"金山","v":"清泉","s":5,"r":"現任2030年約75歲以上；五屆都只有一人登記","a":78,"t":5,"p":837},{"d":"金山","v":"金美","s":5,"r":"現任2030年約75歲以上；五屆都只有一人登記","a":76,"t":5,"p":5461},{"d":"三芝","v":"埔頭","s":4,"r":"現任2030年約75歲以上；2026同額","a":81,"t":5,"p":5439},{"d":"三芝","v":"店子","s":4,"r":"現任2030年約75歲以上；2026同額","a":78,"t":3,"p":553},{"d":"三重","v":"仁忠","s":4,"r":"現任2030年約75歲以上；2026同額","a":76,"t":5,"p":3194},{"d":"三重","v":"吉利","s":4,"r":"現任2030年約75歲以上；2026同額","a":79,"t":2,"p":1388},{"d":"三重","v":"安慶","s":4,"r":"現任2030年約75歲以上；2026同額","a":80,"t":5,"p":1999},{"d":"三重","v":"富福","s":4,"r":"現任2030年約75歲以上；2026同額","a":75,"t":5,"p":2169},{"d":"三重","v":"尚德","s":4,"r":"現任2030年約75歲以上；2026同額","a":79,"t":2,"p":3053},{"d":"三重","v":"永清","s":4,"r":"現任2030年約75歲以上；2026同額","a":76,"t":5,"p":5348},{"d":"三重","v":"永發","s":4,"r":"現任2030年約75歲以上；2026同額","a":78,"t":5,"p":5823},{"d":"三重","v":"瑞德","s":4,"r":"現任2030年約75歲以上；2026同額","a":75,"t":3,"p":2381},{"d":"三重","v":"秀江","s":4,"r":"現任2030年約70-74歲；五屆都只有一人登記","a":70,"t":3,"p":1251},{"d":"三重","v":"維德","s":4,"r":"現任2030年約75歲以上；2026同額","a":79,"t":5,"p":2833},{"d":"三重","v":"萬壽","s":4,"r":"現任2030年約70-74歲；五屆都只有一人登記","a":74,"t":2,"p":1966},{"d":"三重","v":"長江","s":4,"r":"2026空缺只一人登記；五屆都只有一人登記","a":null,"t":null,"p":2040},{"d":"三重","v":"長泰","s":4,"r":"2026空缺只一人登記；五屆都只有一人登記","a":null,"t":null,"p":2194},{"d":"中和","v":"佳和","s":4,"r":"現任2030年約70-74歲；五屆都只有一人登記","a":73,"t":5,"p":4992},{"d":"中和","v":"力行","s":4,"r":"現任2030年約75歲以上；2026同額","a":81,"t":5,"p":6161},{"d":"中和","v":"外南","s":4,"r":"現任2030年約75歲以上；2026同額","a":82,"t":5,"p":7496},{"d":"中和","v":"安平","s":4,"r":"現任2030年約75歲以上；2026同額","a":76,"t":5,"p":5737},{"d":"中和","v":"景文","s":4,"r":"現任2030年約70-74歲；五屆都只有一人登記","a":74,"t":5,"p":4061},{"d":"中和","v":"景本","s":4,"r":"現任2030年約75歲以上；2026同額","a":75,"t":5,"p":2026},{"d":"中和","v":"枋寮","s":4,"r":"現任2030年約70-74歲；五屆都只有一人登記","a":74,"t":5,"p":3678},{"d":"中和","v":"漳和","s":4,"r":"現任2030年約70-74歲；五屆都只有一人登記","a":71,"t":5,"p":3906},{"d":"中和","v":"福真","s":4,"r":"現任2030年約75歲以上；2026同額","a":77,"t":5,"p":4039},{"d":"中和","v":"秀山","s":4,"r":"現任2030年約75歲以上；2026同額","a":76,"t":5,"p":4494},{"d":"土城","v":"員仁","s":4,"r":"現任2030年約75歲以上；2026同額","a":77,"t":5,"p":5879},{"d":"土城","v":"埤林","s":4,"r":"現任2030年約70-74歲；五屆都只有一人登記","a":70,"t":5,"p":8244},{"d":"土城","v":"安和","s":4,"r":"現任2030年約75歲以上；2026同額","a":77,"t":5,"p":5270},{"d":"土城","v":"廣福","s":4,"r":"現任2030年約75歲以上；2026同額","a":76,"t":5,"p":5535},{"d":"土城","v":"永富","s":4,"r":"現任2030年約75歲以上；2026同額","a":78,"t":4,"p":5578},{"d":"土城","v":"永豐","s":4,"r":"現任2030年約75歲以上；2026同額","a":75,"t":5,"p":4487},{"d":"土城","v":"清溪","s":4,"r":"現任2030年約75歲以上；2026同額","a":75,"t":4,"p":6817},{"d":"土城","v":"金城","s":4,"r":"現任2030年約75歲以上；2026同額","a":76,"t":3,"p":6077},{"d":"平溪","v":"南山","s":4,"r":"現任2030年約75歲以上；2026同額","a":78,"t":5,"p":313},{"d":"新店","v":"國校","s":4,"r":"現任2030年約75歲以上；2026同額","a":79,"t":5,"p":2586},{"d":"新店","v":"國豐","s":4,"r":"現任2030年約70-74歲；五屆都只有一人登記","a":74,"t":5,"p":3012},{"d":"新店","v":"塗潭","s":4,"r":"現任2030年約75歲以上；2026同額","a":86,"t":5,"p":1013},{"d":"新店","v":"廣明","s":4,"r":"現任2030年約75歲以上；2026同額","a":79,"t":4,"p":884},{"d":"新店","v":"雙城","s":4,"r":"現任2030年約75歲以上；2026同額","a":78,"t":5,"p":6131},{"d":"新店","v":"頂城","s":4,"r":"現任2030年約70-74歲；五屆都只有一人登記","a":74,"t":5,"p":1578},{"d":"新莊","v":"中誠","s":4,"r":"現任2030年約75歲以上；2026同額","a":78,"t":5,"p":2072},{"d":"新莊","v":"光和","s":4,"r":"現任2030年約75歲以上；2026同額","a":75,"t":5,"p":2783},{"d":"新莊","v":"全安","s":4,"r":"現任2030年約75歲以上；2026同額","a":79,"t":5,"p":4476},{"d":"新莊","v":"後德","s":4,"r":"現任2030年約75歲以上；2026同額","a":79,"t":5,"p":3012},{"d":"新莊","v":"文德","s":4,"r":"現任2030年約70-74歲；五屆都只有一人登記","a":72,"t":5,"p":1786},{"d":"新莊","v":"文明","s":4,"r":"現任2030年約75歲以上；2026同額","a":77,"t":4,"p":1706},{"d":"新莊","v":"立志","s":4,"r":"現任2030年約75歲以上；2026同額","a":77,"t":2,"p":3788},{"d":"新莊","v":"自立","s":4,"r":"現任2030年約75歲以上；2026同額","a":79,"t":5,"p":5245},{"d":"新莊","v":"興漢","s":4,"r":"現任2030年約75歲以上；2026同額","a":86,"t":5,"p":3310},{"d":"板橋","v":"中山","s":4,"r":"現任2030年約75歲以上；2026同額","a":80,"t":5,"p":7336},{"d":"板橋","v":"仁翠","s":4,"r":"2026空缺只一人登記；五屆都只有一人登記","a":null,"t":null,"p":2777},{"d":"板橋","v":"堂春","s":4,"r":"現任2030年約75歲以上；2026同額","a":78,"t":5,"p":4267},{"d":"板橋","v":"大豐","s":4,"r":"現任2030年約70-74歲；五屆都只有一人登記","a":70,"t":5,"p":4481},{"d":"板橋","v":"廣德","s":4,"r":"現任2030年約75歲以上；2026同額","a":77,"t":5,"p":6878},{"d":"板橋","v":"忠誠","s":4,"r":"現任2030年約75歲以上；2026同額","a":76,"t":5,"p":4429},{"d":"板橋","v":"成和","s":4,"r":"現任2030年約75歲以上；2026同額","a":77,"t":5,"p":7413},{"d":"板橋","v":"福丘","s":4,"r":"現任2030年約75歲以上；2026同額","a":77,"t":5,"p":5284},{"d":"板橋","v":"福星","s":4,"r":"現任2030年約75歲以上；2026同額","a":77,"t":4,"p":3488},{"d":"板橋","v":"福翠","s":4,"r":"現任2030年約75歲以上；2026同額","a":80,"t":5,"p":1318},{"d":"板橋","v":"華江","s":4,"r":"現任2030年約75歲以上；2026同額","a":79,"t":5,"p":8058},{"d":"板橋","v":"長安","s":4,"r":"現任2030年約70-74歲；五屆都只有一人登記","a":72,"t":5,"p":4659},{"d":"林口","v":"湖北","s":4,"r":"現任2030年約70-74歲；五屆都只有一人登記","a":71,"t":5,"p":1481},{"d":"林口","v":"湖南","s":4,"r":"現任2030年約75歲以上；2026同額","a":77,"t":3,"p":31948},{"d":"林口","v":"西林","s":4,"r":"現任2030年約70-74歲；五屆都只有一人登記","a":74,"t":5,"p":12708},{"d":"林口","v":"頂福","s":4,"r":"2026空缺只一人登記；五屆都只有一人登記","a":null,"t":null,"p":1103},{"d":"樹林","v":"三興","s":4,"r":"現任2030年約75歲以上；2026同額","a":79,"t":4,"p":4728},{"d":"樹林","v":"中山","s":4,"r":"現任2030年約70-74歲；五屆都只有一人登記","a":73,"t":4,"p":5681},{"d":"樹林","v":"太順","s":4,"r":"現任2030年約75歲以上；2026同額","a":76,"t":5,"p":2812},{"d":"永和","v":"上林","s":4,"r":"現任2030年約75歲以上；2026同額","a":79,"t":5,"p":3458},{"d":"永和","v":"保安","s":4,"r":"2026空缺只一人登記；五屆都只有一人登記","a":null,"t":null,"p":6991},{"d":"永和","v":"前溪","s":4,"r":"現任2030年約75歲以上；2026同額","a":77,"t":5,"p":2079},{"d":"永和","v":"勵行","s":4,"r":"2026空缺只一人登記；五屆都只有一人登記","a":null,"t":null,"p":1237},{"d":"永和","v":"大新","s":4,"r":"現任2030年約75歲以上；2026同額","a":77,"t":5,"p":2665},{"d":"永和","v":"永安","s":4,"r":"現任2030年約75歲以上；2026同額","a":75,"t":5,"p":4237},{"d":"永和","v":"秀朗","s":4,"r":"現任2030年約75歲以上；2026同額","a":78,"t":4,"p":3919},{"d":"汐止","v":"信望","s":4,"r":"現任2030年約75歲以上；2026同額","a":79,"t":5,"p":318},{"d":"汐止","v":"禮門","s":4,"r":"現任2030年約75歲以上；2026同額","a":88,"t":5,"p":1138},{"d":"汐止","v":"金龍","s":4,"r":"現任2030年約70-74歲；五屆都只有一人登記","a":74,"t":5,"p":5665},{"d":"汐止","v":"長安","s":4,"r":"現任2030年約75歲以上；2026同額","a":75,"t":5,"p":1631},{"d":"泰山","v":"山腳","s":4,"r":"現任2030年約75歲以上；2026同額","a":77,"t":5,"p":7008},{"d":"泰山","v":"明志","s":4,"r":"現任2030年約75歲以上；2026同額","a":76,"t":5,"p":3839},{"d":"泰山","v":"福興","s":4,"r":"現任2030年約75歲以上；2026同額","a":75,"t":5,"p":3732},{"d":"泰山","v":"義仁","s":4,"r":"現任2030年約75歲以上；2026同額","a":75,"t":5,"p":9918},{"d":"泰山","v":"義學","s":4,"r":"現任2030年約70-74歲；五屆都只有一人登記","a":70,"t":5,"p":4948},{"d":"淡水","v":"忠寮","s":4,"r":"現任2030年約75歲以上；2026同額","a":78,"t":5,"p":1115},{"d":"淡水","v":"新義","s":4,"r":"現任2030年約75歲以上；2026同額","a":75,"t":5,"p":4198},{"d":"淡水","v":"興仁","s":4,"r":"現任2030年約75歲以上；2026同額","a":76,"t":4,"p":1510},{"d":"淡水","v":"草東","s":4,"r":"現任2030年約70-74歲；五屆都只有一人登記","a":72,"t":5,"p":719},{"d":"淡水","v":"長庚","s":4,"r":"現任2030年約75歲以上；2026同額","a":78,"t":5,"p":1419},{"d":"瑞芳","v":"崇文","s":4,"r":"2026空缺只一人登記；五屆都只有一人登記","a":null,"t":null,"p":286},{"d":"瑞芳","v":"福住","s":4,"r":"現任2030年約70-74歲；五屆都只有一人登記","a":73,"t":5,"p":157},{"d":"瑞芳","v":"龍安","s":4,"r":"現任2030年約70-74歲；五屆都只有一人登記","a":72,"t":4,"p":608},{"d":"石碇","v":"潭邊","s":4,"r":"現任2030年約75歲以上；2026同額","a":79,"t":5,"p":812},{"d":"石碇","v":"烏塗","s":4,"r":"現任2030年約75歲以上；2026同額","a":75,"t":3,"p":572},{"d":"石碇","v":"豐林","s":4,"r":"現任2030年約75歲以上；2026同額","a":79,"t":3,"p":311},{"d":"石門","v":"乾華","s":4,"r":"2026空缺只一人登記；五屆都只有一人登記","a":null,"t":null,"p":260},{"d":"石門","v":"尖鹿","s":4,"r":"現任2030年約75歲以上；2026同額","a":79,"t":4,"p":1516},{"d":"萬里","v":"北基","s":4,"r":"現任2030年約75歲以上；2026同額","a":76,"t":5,"p":2968},{"d":"萬里","v":"溪底","s":4,"r":"現任2030年約75歲以上；2026同額","a":79,"t":5,"p":645},{"d":"蘆洲","v":"仁愛","s":4,"r":"現任2030年約75歲以上；2026同額","a":75,"t":5,"p":5291},{"d":"蘆洲","v":"光明","s":4,"r":"現任2030年約70-74歲；五屆都只有一人登記","a":73,"t":5,"p":4837},{"d":"蘆洲","v":"忠孝","s":4,"r":"現任2030年約75歲以上；2026同額","a":75,"t":2,"p":2412},{"d":"蘆洲","v":"樓厝","s":4,"r":"現任2030年約70-74歲；五屆都只有一人登記","a":72,"t":5,"p":6769},{"d":"蘆洲","v":"福安","s":4,"r":"2026空缺只一人登記；五屆都只有一人登記","a":null,"t":null,"p":3172},{"d":"貢寮","v":"福隆","s":4,"r":"現任2030年約75歲以上；2026同額","a":81,"t":5,"p":1606},{"d":"金山","v":"西湖","s":4,"r":"現任2030年約75歲以上；2026同額","a":78,"t":3,"p":168},{"d":"雙溪","v":"平林","s":4,"r":"現任2030年約75歲以上；2026同額","a":75,"t":5,"p":865},{"d":"雙溪","v":"雙溪","s":4,"r":"現任2030年約75歲以上；2026同額","a":85,"t":5,"p":450},{"d":"鶯歌","v":"二甲","s":4,"r":"現任2030年約75歲以上；2026同額","a":78,"t":5,"p":913},{"d":"鶯歌","v":"北鶯","s":4,"r":"現任2030年約75歲以上；2026同額","a":80,"t":5,"p":4601},{"d":"鶯歌","v":"永吉","s":4,"r":"現任2030年約75歲以上；2026同額","a":75,"t":5,"p":5001},{"d":"三峽","v":"三峽","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":301},{"d":"三峽","v":"介壽","s":3,"r":"現任2030年約70-74歲；2026同額","a":72,"t":3,"p":7067},{"d":"三峽","v":"嘉添","s":3,"r":"現任2030年約70-74歲；2026同額","a":74,"t":5,"p":2199},{"d":"三峽","v":"大埔","s":3,"r":"現任2030年約75歲以上","a":75,"t":5,"p":4033},{"d":"三峽","v":"安坑","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":1315},{"d":"三峽","v":"溪南","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":5,"p":1527},{"d":"三峽","v":"金圳","s":3,"r":"現任2030年約70-74歲；2026同額","a":70,"t":5,"p":484},{"d":"三芝","v":"圓山","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":523},{"d":"三芝","v":"埔坪","s":3,"r":"現任2030年約70-74歲；2026同額","a":74,"t":5,"p":7110},{"d":"三芝","v":"後厝","s":3,"r":"現任2030年約75歲以上","a":90,"t":5,"p":2249},{"d":"三芝","v":"新庄","s":3,"r":"現任2030年約75歲以上","a":76,"t":5,"p":815},{"d":"三芝","v":"興華","s":3,"r":"現任2030年約70-74歲；2026同額","a":74,"t":5,"p":1251},{"d":"三芝","v":"茂長","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":641},{"d":"三芝","v":"錫板","s":3,"r":"現任2030年約70-74歲；2026同額","a":72,"t":5,"p":655},{"d":"三重","v":"三安","s":3,"r":"現任2030年約75歲以上","a":79,"t":5,"p":2593},{"d":"三重","v":"中興","s":3,"r":"現任2030年約75歲以上","a":81,"t":3,"p":4322},{"d":"三重","v":"仁義","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":5,"p":1472},{"d":"三重","v":"仁華","s":3,"r":"現任2030年約70-74歲；2026同額","a":74,"t":5,"p":4489},{"d":"三重","v":"介壽","s":3,"r":"現任2030年約70-74歲；2026同額","a":74,"t":5,"p":1162},{"d":"三重","v":"光榮","s":3,"r":"現任2030年約70-74歲；2026同額","a":73,"t":4,"p":1363},{"d":"三重","v":"光陽","s":3,"r":"現任2030年約70-74歲；2026同額","a":70,"t":3,"p":6305},{"d":"三重","v":"六福","s":3,"r":"現任2030年約70-74歲；2026同額","a":70,"t":5,"p":5798},{"d":"三重","v":"大有","s":3,"r":"現任2030年約70-74歲；2026同額","a":74,"t":4,"p":5245},{"d":"三重","v":"德厚","s":3,"r":"現任2030年約70-74歲；2026同額","a":70,"t":3,"p":1074},{"d":"三重","v":"民生","s":3,"r":"現任2030年約70-74歲；2026同額","a":70,"t":4,"p":4344},{"d":"三重","v":"永順","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":5,"p":4990},{"d":"三重","v":"田中","s":3,"r":"現任2030年約70-74歲；2026同額","a":74,"t":4,"p":6266},{"d":"三重","v":"田心","s":3,"r":"現任2030年約75歲以上","a":78,"t":2,"p":4007},{"d":"三重","v":"福德","s":3,"r":"現任2030年約70-74歲；2026同額","a":72,"t":5,"p":4309},{"d":"三重","v":"福田","s":3,"r":"現任2030年約75歲以上","a":77,"t":4,"p":3353},{"d":"三重","v":"谷王","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":3,"p":2106},{"d":"三重","v":"重明","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":4,"p":4082},{"d":"三重","v":"錦田","s":3,"r":"現任2030年約75歲以上","a":75,"t":2,"p":2188},{"d":"三重","v":"順德","s":3,"r":"現任2030年約70-74歲；2026同額","a":74,"t":5,"p":2150},{"d":"三重","v":"龍濱","s":3,"r":"現任2030年約70-74歲；2026同額","a":73,"t":4,"p":3291},{"d":"中和","v":"信和","s":3,"r":"現任2030年約75歲以上","a":75,"t":3,"p":4104},{"d":"中和","v":"員山","s":3,"r":"現任2030年約75歲以上","a":77,"t":5,"p":7052},{"d":"中和","v":"嘉慶","s":3,"r":"現任2030年約70-74歲；2026同額","a":70,"t":5,"p":4217},{"d":"中和","v":"壽南","s":3,"r":"現任2030年約75歲以上","a":82,"t":5,"p":2731},{"d":"中和","v":"崇南","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":4374},{"d":"中和","v":"德穗","s":3,"r":"現任2030年約75歲以上","a":75,"t":5,"p":4476},{"d":"中和","v":"德行","s":3,"r":"現任2030年約70-74歲；2026同額","a":70,"t":5,"p":6715},{"d":"中和","v":"新南","s":3,"r":"現任2030年約70-74歲；2026同額","a":73,"t":5,"p":8139},{"d":"中和","v":"景安","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":4815},{"d":"中和","v":"民生","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":5,"p":4081},{"d":"中和","v":"秀仁","s":3,"r":"現任2030年約70-74歲；2026同額","a":70,"t":5,"p":3292},{"d":"中和","v":"秀成","s":3,"r":"現任2030年約70-74歲；2026同額","a":72,"t":5,"p":3397},{"d":"中和","v":"秀福","s":3,"r":"現任2030年約75歲以上","a":83,"t":5,"p":4927},{"d":"中和","v":"自強","s":3,"r":"現任2030年約75歲以上","a":79,"t":3,"p":4955},{"d":"五股","v":"五龍","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":1344},{"d":"五股","v":"民義","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":3702},{"d":"八里","v":"米倉","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":4057},{"d":"八里","v":"訊塘","s":3,"r":"現任2030年約70-74歲；2026同額","a":74,"t":5,"p":6326},{"d":"土城","v":"學府","s":3,"r":"現任2030年約70-74歲；2026同額","a":73,"t":5,"p":3528},{"d":"土城","v":"延和","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":5,"p":6813},{"d":"土城","v":"延壽","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":4379},{"d":"土城","v":"廷寮","s":3,"r":"現任2030年約70-74歲；2026同額","a":70,"t":3,"p":4835},{"d":"土城","v":"永寧","s":3,"r":"現任2030年約75歲以上","a":75,"t":5,"p":8859},{"d":"土城","v":"瑞興","s":3,"r":"現任2030年約75歲以上","a":75,"t":5,"p":3025},{"d":"土城","v":"裕生","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":5,"p":5654},{"d":"土城","v":"長風","s":3,"r":"現任2030年約75歲以上","a":75,"t":5,"p":2073},{"d":"土城","v":"青雲","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":5,"p":3947},{"d":"土城","v":"頂新","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":3,"p":3319},{"d":"坪林","v":"上德","s":3,"r":"現任2030年約70-74歲；2026同額","a":74,"t":2,"p":866},{"d":"坪林","v":"石","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":null},{"d":"平溪","v":"平湖","s":3,"r":"現任2030年約70-74歲；2026同額","a":74,"t":3,"p":147},{"d":"平溪","v":"白石","s":3,"r":"現任2030年約70-74歲；2026同額","a":74,"t":5,"p":236},{"d":"平溪","v":"菁桐","s":3,"r":"現任2030年約75歲以上","a":79,"t":2,"p":248},{"d":"新店","v":"員潭","s":3,"r":"現任2030年約75歲以上","a":75,"t":2,"p":5321},{"d":"新店","v":"大同","s":3,"r":"現任2030年約70-74歲；2026同額","a":70,"t":4,"p":3705},{"d":"新店","v":"太平","s":3,"r":"現任2030年約70-74歲；2026同額","a":72,"t":5,"p":3098},{"d":"新店","v":"寶安","s":3,"r":"現任2030年約70-74歲；2026同額","a":73,"t":5,"p":5291},{"d":"新店","v":"屈尺","s":3,"r":"現任2030年約75歲以上","a":77,"t":4,"p":2522},{"d":"新店","v":"建國","s":3,"r":"現任2030年約70-74歲；2026同額","a":72,"t":5,"p":2987},{"d":"新店","v":"德安","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":5,"p":5991},{"d":"新店","v":"文中","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":5,"p":1873},{"d":"新店","v":"新和","s":3,"r":"現任2030年約75歲以上","a":77,"t":5,"p":4031},{"d":"新店","v":"新安","s":3,"r":"現任2030年約75歲以上","a":77,"t":5,"p":4117},{"d":"新店","v":"新生","s":3,"r":"現任2030年約70-74歲；2026同額","a":72,"t":5,"p":5799},{"d":"新店","v":"日興","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":2,"p":5852},{"d":"新店","v":"江陵","s":3,"r":"現任2030年約70-74歲；2026同額","a":72,"t":5,"p":5487},{"d":"新店","v":"玫瑰","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":5989},{"d":"新店","v":"長春","s":3,"r":"現任2030年約70-74歲；2026同額","a":70,"t":5,"p":2583},{"d":"新店","v":"龜山","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":1707},{"d":"新莊","v":"中宏","s":3,"r":"現任2030年約75歲以上","a":78,"t":5,"p":3635},{"d":"新莊","v":"中隆","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":6682},{"d":"新莊","v":"光正","s":3,"r":"現任2030年約70-74歲；2026同額","a":70,"t":5,"p":4681},{"d":"新莊","v":"富國","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":3,"p":2245},{"d":"新莊","v":"建福","s":3,"r":"現任2030年約75歲以上","a":77,"t":4,"p":2440},{"d":"新莊","v":"忠孝","s":3,"r":"現任2030年約75歲以上","a":81,"t":5,"p":5180},{"d":"新莊","v":"恆安","s":3,"r":"現任2030年約70-74歲；2026同額","a":73,"t":5,"p":4439},{"d":"新莊","v":"文聖","s":3,"r":"現任2030年約75歲以上","a":78,"t":5,"p":3670},{"d":"新莊","v":"昌明","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":4,"p":3483},{"d":"新莊","v":"榮和","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":6055},{"d":"新莊","v":"福興","s":3,"r":"現任2030年約70-74歲；2026同額","a":73,"t":3,"p":6270},{"d":"新莊","v":"立基","s":3,"r":"現任2030年約70-74歲；2026同額","a":73,"t":5,"p":6058},{"d":"新莊","v":"立泰","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":5545},{"d":"新莊","v":"立言","s":3,"r":"現任2030年約70-74歲；2026同額","a":74,"t":5,"p":4876},{"d":"新莊","v":"自強","s":3,"r":"現任2030年約70-74歲；2026同額","a":73,"t":4,"p":2517},{"d":"新莊","v":"萬安","s":3,"r":"現任2030年約75歲以上","a":75,"t":3,"p":3750},{"d":"新莊","v":"西盛","s":3,"r":"現任2030年約70-74歲；2026同額","a":70,"t":5,"p":14166},{"d":"板橋","v":"光華","s":3,"r":"現任2030年約70-74歲；2026同額","a":73,"t":4,"p":2566},{"d":"板橋","v":"吉翠","s":3,"r":"現任2030年約70-74歲；2026同額","a":74,"t":5,"p":3666},{"d":"板橋","v":"和平","s":3,"r":"現任2030年約75歲以上","a":81,"t":5,"p":4404},{"d":"板橋","v":"國光","s":3,"r":"現任2030年約75歲以上","a":78,"t":2,"p":3629},{"d":"板橋","v":"埤墘","s":3,"r":"現任2030年約75歲以上","a":77,"t":5,"p":4724},{"d":"板橋","v":"大安","s":3,"r":"現任2030年約75歲以上","a":80,"t":2,"p":3957},{"d":"板橋","v":"大觀","s":3,"r":"現任2030年約70-74歲；2026同額","a":72,"t":4,"p":3595},{"d":"板橋","v":"宏翠","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":6048},{"d":"板橋","v":"富貴","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":4,"p":2253},{"d":"板橋","v":"居仁","s":3,"r":"現任2030年約70-74歲；2026同額","a":73,"t":5,"p":3965},{"d":"板橋","v":"嵐翠","s":3,"r":"現任2030年約70-74歲；2026同額","a":72,"t":5,"p":2358},{"d":"板橋","v":"建國","s":3,"r":"現任2030年約70-74歲；2026同額","a":74,"t":3,"p":3301},{"d":"板橋","v":"後埔","s":3,"r":"現任2030年約75歲以上","a":80,"t":3,"p":4038},{"d":"板橋","v":"文化","s":3,"r":"現任2030年約75歲以上","a":75,"t":4,"p":3338},{"d":"板橋","v":"新生","s":3,"r":"現任2030年約70-74歲；2026同額","a":72,"t":5,"p":4145},{"d":"板橋","v":"景星","s":3,"r":"現任2030年約70-74歲；2026同額","a":74,"t":5,"p":3614},{"d":"板橋","v":"朝陽","s":3,"r":"現任2030年約75歲以上","a":76,"t":5,"p":3307},{"d":"板橋","v":"江翠","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":5281},{"d":"板橋","v":"深丘","s":3,"r":"現任2030年約70-74歲；2026同額","a":73,"t":4,"p":9255},{"d":"板橋","v":"溪洲","s":3,"r":"現任2030年約70-74歲；2026同額","a":70,"t":5,"p":5899},{"d":"板橋","v":"福祿","s":3,"r":"現任2030年約70-74歲；2026同額","a":70,"t":5,"p":4301},{"d":"板橋","v":"純翠","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":5717},{"d":"板橋","v":"聚安","s":3,"r":"現任2030年約70-74歲；2026同額","a":72,"t":4,"p":5180},{"d":"板橋","v":"自強","s":3,"r":"現任2030年約70-74歲；2026同額","a":73,"t":5,"p":5021},{"d":"板橋","v":"華德","s":3,"r":"現任2030年約75歲以上","a":76,"t":5,"p":6991},{"d":"板橋","v":"華翠","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":2,"p":3406},{"d":"板橋","v":"西安","s":3,"r":"現任2030年約70-74歲；2026同額","a":73,"t":2,"p":2798},{"d":"板橋","v":"重慶","s":3,"r":"現任2030年約70-74歲；2026同額","a":70,"t":3,"p":8652},{"d":"板橋","v":"長壽","s":3,"r":"現任2030年約75歲以上","a":80,"t":5,"p":2833},{"d":"板橋","v":"龍安","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":5,"p":2707},{"d":"林口","v":"仁愛","s":3,"r":"現任2030年約70-74歲；2026同額","a":70,"t":4,"p":7641},{"d":"林口","v":"南勢","s":3,"r":"現任2030年約70-74歲；2026同額","a":72,"t":5,"p":33894},{"d":"林口","v":"太平","s":3,"r":"現任2030年約70-74歲；2026同額","a":72,"t":5,"p":1726},{"d":"林口","v":"東勢","s":3,"r":"現任2030年約70-74歲；2026同額","a":70,"t":5,"p":8205},{"d":"樹林","v":"光興","s":3,"r":"現任2030年約75歲以上","a":77,"t":5,"p":4044},{"d":"樹林","v":"圳生","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":1492},{"d":"樹林","v":"東園","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":5,"p":1888},{"d":"樹林","v":"東山","s":3,"r":"現任2030年約75歲以上","a":88,"t":5,"p":3136},{"d":"樹林","v":"樂山","s":3,"r":"現任2030年約70-74歲；2026同額","a":73,"t":5,"p":2117},{"d":"樹林","v":"樹南","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":4107},{"d":"樹林","v":"樹西","s":3,"r":"現任2030年約75歲以上","a":76,"t":5,"p":5195},{"d":"永和","v":"保順","s":3,"r":"現任2030年約75歲以上","a":76,"t":5,"p":11015},{"d":"永和","v":"和平","s":3,"r":"現任2030年約75歲以上","a":76,"t":5,"p":4860},{"d":"永和","v":"文化","s":3,"r":"現任2030年約75歲以上","a":81,"t":5,"p":2749},{"d":"永和","v":"民治","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":2897},{"d":"永和","v":"福林","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":2,"p":3349},{"d":"永和","v":"秀得","s":3,"r":"現任2030年約75歲以上","a":78,"t":5,"p":2695},{"d":"永和","v":"竹林","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":3549},{"d":"永和","v":"網溪","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":1157},{"d":"汐止","v":"城中","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":4809},{"d":"汐止","v":"大同","s":3,"r":"現任2030年約70-74歲；2026同額","a":70,"t":3,"p":2982},{"d":"汐止","v":"復興","s":3,"r":"現任2030年約70-74歲；2026同額","a":74,"t":5,"p":7515},{"d":"汐止","v":"新昌","s":3,"r":"現任2030年約70-74歲；2026同額","a":72,"t":4,"p":5740},{"d":"汐止","v":"東勢","s":3,"r":"現任2030年約75歲以上","a":76,"t":3,"p":5282},{"d":"汐止","v":"白雲","s":3,"r":"現任2030年約75歲以上","a":79,"t":5,"p":4903},{"d":"汐止","v":"福德","s":3,"r":"現任2030年約70-74歲；2026同額","a":73,"t":4,"p":3604},{"d":"汐止","v":"長青","s":3,"r":"現任2030年約70-74歲；2026同額","a":74,"t":5,"p":972},{"d":"泰山","v":"同興","s":3,"r":"現任2030年約70-74歲；2026同額","a":74,"t":4,"p":3922},{"d":"泰山","v":"泰友","s":3,"r":"現任2030年約75歲以上","a":79,"t":2,"p":1991},{"d":"淡水","v":"中興","s":3,"r":"現任2030年約70-74歲；2026同額","a":74,"t":5,"p":4036},{"d":"淡水","v":"北投","s":3,"r":"現任2030年約70-74歲；2026同額","a":73,"t":4,"p":12144},{"d":"淡水","v":"屯山","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":1059},{"d":"淡水","v":"忠山","s":3,"r":"現任2030年約75歲以上","a":84,"t":5,"p":832},{"d":"淡水","v":"新生","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":412},{"d":"淡水","v":"民安","s":3,"r":"現任2030年約70-74歲；2026同額","a":73,"t":5,"p":670},{"d":"淡水","v":"民生","s":3,"r":"現任2030年約70-74歲；2026同額","a":74,"t":5,"p":7455},{"d":"淡水","v":"油車","s":3,"r":"現任2030年約70-74歲；2026同額","a":72,"t":5,"p":5571},{"d":"淡水","v":"竿蓁","s":3,"r":"現任2030年約70-74歲；2026同額","a":74,"t":5,"p":12529},{"d":"淡水","v":"義山","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":2,"p":2487},{"d":"深坑","v":"賴仲","s":3,"r":"現任2030年約75歲以上","a":75,"t":4,"p":2463},{"d":"烏來","v":"烏來","s":3,"r":"現任2030年約75歲以上","a":75,"t":2,"p":2803},{"d":"瑞芳","v":"光復","s":3,"r":"現任2030年約75歲以上","a":76,"t":4,"p":243},{"d":"瑞芳","v":"南雅","s":3,"r":"現任2030年約70-74歲；2026同額","a":72,"t":5,"p":255},{"d":"瑞芳","v":"新峰","s":3,"r":"現任2030年約75歲以上","a":76,"t":4,"p":3565},{"d":"瑞芳","v":"永慶","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":2,"p":400},{"d":"瑞芳","v":"瑞濱","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":2007},{"d":"瑞芳","v":"瓜山","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":166},{"d":"瑞芳","v":"頌德","s":3,"r":"現任2030年約75歲以上","a":75,"t":4,"p":309},{"d":"石碇","v":"中民","s":3,"r":"現任2030年約70-74歲；2026同額","a":72,"t":5,"p":752},{"d":"石碇","v":"光明","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":264},{"d":"石碇","v":"永定","s":3,"r":"現任2030年約70-74歲；2026同額","a":72,"t":4,"p":618},{"d":"石碇","v":"石碇","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":5,"p":393},{"d":"石碇","v":"隆盛","s":3,"r":"現任2030年約75歲以上","a":75,"t":5,"p":693},{"d":"石門","v":"山溪","s":3,"r":"現任2030年約75歲以上","a":87,"t":5,"p":865},{"d":"萬里","v":"崁脚","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":null},{"d":"萬里","v":"龜吼","s":3,"r":"現任2030年約70-74歲；2026同額","a":72,"t":5,"p":2860},{"d":"蘆洲","v":"九芎","s":3,"r":"現任2030年約75歲以上","a":87,"t":5,"p":5458},{"d":"蘆洲","v":"仁復","s":3,"r":"2026空缺只一人登記；2026同額","a":null,"t":null,"p":2164},{"d":"蘆洲","v":"仁德","s":3,"r":"現任2030年約70-74歲；2026同額","a":72,"t":4,"p":5581},{"d":"蘆洲","v":"信義","s":3,"r":"現任2030年約70-74歲；2026同額","a":73,"t":5,"p":4018},{"d":"蘆洲","v":"延平","s":3,"r":"現任2030年約75歲以上","a":83,"t":5,"p":4287},{"d":"蘆洲","v":"忠義","s":3,"r":"現任2030年約75歲以上","a":75,"t":4,"p":3339},{"d":"蘆洲","v":"恆德","s":3,"r":"現任2030年約75歲以上","a":78,"t":4,"p":6127},{"d":"蘆洲","v":"水湳","s":3,"r":"現任2030年約70-74歲；2026同額","a":72,"t":5,"p":10954},{"d":"蘆洲","v":"永康","s":3,"r":"現任2030年約75歲以上","a":75,"t":4,"p":7141},{"d":"貢寮","v":"美豐","s":3,"r":"現任2030年約70-74歲；2026同額","a":74,"t":3,"p":695},{"d":"金山","v":"美田","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":2,"p":4325},{"d":"金山","v":"重和","s":3,"r":"現任2030年約75歲以上","a":76,"t":5,"p":1232},{"d":"雙溪","v":"共和","s":3,"r":"現任2030年約70-74歲；2026同額","a":70,"t":2,"p":333},{"d":"雙溪","v":"泰平","s":3,"r":"現任2030年約70-74歲；2026同額","a":73,"t":2,"p":1246},{"d":"鶯歌","v":"中湖","s":3,"r":"現任2030年約75歲以上","a":75,"t":2,"p":5656},{"d":"鶯歌","v":"二橋","s":3,"r":"現任2030年約75歲以上","a":79,"t":3,"p":8923},{"d":"鶯歌","v":"東湖","s":3,"r":"現任2030年約75歲以上","a":82,"t":5,"p":270},{"d":"鶯歌","v":"東鶯","s":3,"r":"現任2030年約70-74歲；2026同額","a":71,"t":5,"p":1089}]}</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>n==null?'—':Number(n).toLocaleString('zh-Hant');
+const bar=(lab,v,max,val,col,hl)=>`<div class="br${hl?' hl':''}"><span>${lab}</span><div class="t"><span style="width:${(100*v/max).toFixed(1)}%;background:${col}"></span></div><b>${val}</b></div>`;
+
+// trend
+const tr=D.trend;
+$('#trend').innerHTML=tr.map(([y,v,a,b])=>bar(y+' 年',v,60,v+'%',y==='2026'?'var(--chg)':'var(--stay)',y==='2026')).join('');
+[...$('#trend').children].forEach((el,i)=>{const [y,v,a,b,na,nb,nv]=tr[i];el.dataset.tip=`新北 ${fmt(a)}／${fmt(b)}（${v}%）\n全國 ${fmt(na)}／${fmt(nb)}（${nv}%）`;el.tabIndex=0;});
+{const tip=document.createElement('div');tip.id='tip';tip.setAttribute('role','tooltip');document.body.appendChild(tip);
+ const show=(el,x,y)=>{tip.textContent=el.dataset.tip;tip.style.display='block';const w=tip.offsetWidth,h=tip.offsetHeight;
+  tip.style.left=Math.max(8,Math.min(x+14,innerWidth-w-8))+'px';tip.style.top=Math.max(8,y-h-12)+'px';};
+ const hide=()=>{tip.style.display='none'};
+ document.querySelectorAll('[data-tip]').forEach(el=>{
+  el.addEventListener('pointermove',e=>show(el,e.clientX,e.clientY));
+  el.addEventListener('pointerleave',hide);
+  el.addEventListener('focus',()=>{const r=el.getBoundingClientRect();show(el,r.left+r.width/2,r.top);});
+  el.addEventListener('blur',hide);});
+ addEventListener('scroll',hide,{passive:true});}
+
+// age outcome
+const ao=D.ageout;
+$('#ageout').innerHTML=ao.map(r=>{
+ const t=r.stay+r.quit+r.lost+r.other;
+ const seg=(v,c)=>v?`<span style="width:${100*v/t}%;background:${c}" title="${v}">${100*v/t>=8?Math.round(100*v/t)+'%':''}</span>`:'';
+ return `<div class="srow"><span>${esc(r.band)}<br><small class="src" style="margin:0">${t} 位</small></span><div class="stack">${seg(r.stay,'var(--stay)')}${seg(r.quit,'var(--chg)')}${seg(r.lost,'var(--yel)')}${seg(r.other,'var(--soft)')}</div></div>`;
+}).join('');
+
+// age 2030
+const a=D.age2030,tot=a.reduce((s,x)=>s+x[1],0);
+$('#age2030').innerHTML=a.map(([l,v,c])=>`<span style="width:${100*v/tot}%;background:${c}">${v}</span>`).join('');
+
+// pop bins
+const pb=D.popbins,pm=Math.max(...pb.map(x=>x[1]));
+$('#popbins').innerHTML=pb.map(([l,v])=>bar(l,v,pm,v+' 里','var(--stay)')).join('');
+const ph=D.perhead,phm=Math.max(...ph.map(x=>x[1]));
+$('#perhead').innerHTML=ph.map(([l,v])=>bar(l,v,phm,fmt(v)+' 元','var(--chg)')).join('');
+
+// timeline
+$('#timeline').innerHTML=D.timeline.map(s=>`<div class="step"><div class="w">${esc(s.w)}</div><h3>${esc(s.h)}</h3><ul class="l">${s.items.map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div>`).join('');
+
+// district table
+const cols=[['district','區',0],['villages_2026','里數',1],['single_pct_2026','2026 同額',1],['incumbent_75plus_in_2030','現任 2030 年 75+',1],['incumbent_70plus_in_2030','現任 2030 年 70+',1],['pop_per_village_median','里人口中位數',1],['newcomer_quit','新人一屆就走',1]];
+let sk='villages_2026',sd=-1;
+function drawD(){
+ const rows=[...D.districts].sort((x,y)=>{const a=x[sk],b=y[sk];return (typeof a==='string'?a.localeCompare(b,'zh-Hant'):(a-b))*sd});
+ const mx=Math.max(...D.districts.map(r=>r.single_pct_2026));
+ $('#dtab').innerHTML=`<thead><tr>${cols.map(([k,l,n])=>`<th class="${n?'num':''}"><button data-k="${k}" aria-label="依${l}排序">${l}${k===sk?(sd<0?' ↓':' ↑'):''}</button></th>`).join('')}</tr></thead><tbody>`+
+ rows.map(r=>`<tr><td data-l="區">${esc(r.district)}</td><td class="num" data-l="里數">${r.villages_2026}</td><td class="num" data-l="2026 同額"><span class="mtrack"><span class="mini" style="width:${(40*r.single_pct_2026/mx).toFixed(0)}px${r.single_pct_2026<40?';background:var(--r3)':r.single_pct_2026<60?';background:var(--r2)':''}"></span></span>${Number(r.single_pct_2026).toFixed(1)}%</td><td class="num" data-l="2030 年 75+">${r.incumbent_75plus_in_2030}</td><td class="num" data-l="2030 年 70+">${r.incumbent_70plus_in_2030}</td><td class="num" data-l="里人口中位數">${fmt(Math.round(r.pop_per_village_median))}</td><td class="num" data-l="新人一屆就走">${r.newcomer_quit}／${r.newcomers_2010_2018}</td></tr>`).join('')+'</tbody>';
+}
+$('#dtab').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(!b)return;const k=b.dataset.k;if(k===sk)sd=-sd;else{sk=k;sd=k==='district'?1:-1}drawD()});
+drawD();
+
+// priority list
+const P=D.priority;
+const ds=[...new Set(P.map(r=>r.d))].sort((x,y)=>P.filter(r=>r.d===y).length-P.filter(r=>r.d===x).length);
+$('#dsel').innerHTML='<option value="">全部 29 區</option>'+ds.map(d=>`<option value="${esc(d)}">${esc(d)}（${P.filter(r=>r.d===d).length}）</option>`).join('');
+let mins=4;
+const opts=[[5,'只看 5 分'],[4,'4 分以上'],[3,'3 分以上']];
+function drawChips(){$('#minsc').innerHTML=opts.map(([v,l])=>`<button data-v="${v}" class="${v===mins?'on':''}" aria-pressed="${v===mins}">${l}</button>`).join('')}
+$('#minsc').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;mins=+b.dataset.v;drawChips();drawP()});
+$('#dsel').addEventListener('change',drawP);
+function band(a){return a==null?'—':a>=75?'75 歲以上':a>=70?'70–74 歲':'未滿 70'}
+function drawP(){
+ const d=$('#dsel').value;
+ const rows=P.filter(r=>r.s>=mins&&(!d||r.d===d));
+ $('#lcount').textContent=`${rows.length} 個里`;
+ $('#ptab').innerHTML='<thead><tr><th>區</th><th>里</th><th class="num">接棒分數</th><th>為什麼</th><th>現任 2030 年</th><th class="num">連任屆數</th><th class="num">人口</th></tr></thead><tbody>'+
+ rows.map(r=>`<tr><td data-l="區">${esc(r.d)}</td><td data-l="里">${esc(r.v)}里</td><td class="num" data-l="接棒分數">${r.s}</td><td data-l="為什麼">${esc(r.r)}</td><td data-l="現任 2030 年">${band(r.a)}</td><td class="num" data-l="連任屆數">${r.t??'—'}</td><td class="num" data-l="人口">${fmt(r.p)}</td></tr>`).join('')+'</tbody>';
+}
+drawChips();drawP();
+}
+</script>
+</body>
+</html>
